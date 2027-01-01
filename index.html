@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b1a2e">
+  <title>Lyra</title>
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="phone">
+
+    <p id="sourceInfo" class="source-info">Local Music • Add files to begin</p>
+
+    <header class="topbar">
+      <h1>Now Playing</h1>
+    </header>
+
+    <section class="art-wrap">
+      <div id="art" class="art">
+        <span class="art-title">Lyra</span>
+      </div>
+    </section>
+
+    <section class="meta">
+      <h2 id="title">Nothing playing</h2>
+      <p id="artist">Choose a song to begin</p>
+    </section>
+
+    <section class="glass panel">
+      <button id="addFiles" class="pill">Add music files</button>
+      <input id="fileInput" type="file" accept="audio/*" multiple hidden>
+    </section>
+
+    <section class="progress">
+      <input id="seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+      <div class="times">
+        <span id="cur">0:00</span>
+        <span id="dur">0:00</span>
+      </div>
+    </section>
+
+    <section class="controls">
+      <button id="shuffle" class="round small" aria-label="Shuffle" aria-pressed="false">⤮</button>
+      <button id="prev" class="round" aria-label="Previous">⏮</button>
+      <button id="play" class="round main" aria-label="Play or pause">▶</button>
+      <button id="next" class="round" aria-label="Next">⏭</button>
+      <button id="repeat" class="round small" aria-label="Repeat" aria-pressed="false">⟲</button>
+    </section>
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
